@@ -1,0 +1,23 @@
+body{
+    background:linear-gradient(to right, #5f7cff, #ed7bfe);
+}
+.content{
+    background-color: white;
+    border: solid white 1px;
+    border-radius: 10px;
+    height: 220px;
+    width:300px;
+    padding:25px;
+    margin: 180px; 
+   display: grid;
+   place-items: center;
+   text-align: center;
+}
+button{
+    background-color: #ed7bfe;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 24px;
+    cursor: pointer;
+}
